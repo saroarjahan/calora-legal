@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calora — Privacy Policy</title>
+<style>
+:root{color-scheme:light dark;--fg:#17123F;--muted:#5F5C74;--bg:#F9F6FC;--card:#fff;--line:#ECE7F0;--brand:#4A23A8}
+@media (prefers-color-scheme:dark){:root{--fg:#F7F3FC;--muted:#BAB2C8;--bg:#0B0712;--card:#15101C;--line:#2F2739;--brand:#B37BFF}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{max-width:760px;margin:0 auto;padding:24px 20px 0;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header a{color:var(--brand);text-decoration:none;font-weight:600}
+header .logo{font-weight:800;font-size:20px;color:var(--fg);margin-right:auto}
+main{max-width:760px;margin:16px auto 48px;padding:8px 24px 24px;background:var(--card);border:1px solid var(--line);border-radius:20px}
+h1{font-size:28px;line-height:1.25}h2{font-size:20px;margin-top:32px}
+a{color:var(--brand)}em{color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+</style></head><body>
+<header><span class="logo">Calora</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></header>
+<main><h1>Calora — Privacy Policy</h1>
+<p><em>Last updated: 14 December 2026</em></p>
+<p>Calora (&quot;the app&quot;) is a nutrition diary that estimates calories and nutrients from photos or descriptions of your meals. This policy explains what data the app handles, why, and your choices. We have designed Calora so that <strong>your diary stays on your phone</strong> by default.</p>
+<p><strong>Who is responsible:</strong> Md Saroar Jahan (the developer of Calora).
+<strong>Contact:</strong> <a href="mailto:support.calora.ai@gmail.com">support.calora.ai@gmail.com</a></p>
+<h2>1. Data stored on your phone</h2>
+<p>When you use Calora, the following is stored <strong>only on your device</strong>, in the app&#39;s private storage:</p>
+<ul>
+<li>Your profile: name, date of birth, sex, height, weight history, goals and calorie/macro targets.</li>
+<li>Food and diet preferences and allergies you choose to enter.</li>
+<li>Your meal diary: meal names, descriptions, foods, calories, macronutrients and estimated vitamins/minerals.</li>
+<li>Meal photos and your profile photo.</li>
+<li>Weekly reports and reminder settings.</li>
+<li>Calories burned that you enter, and — if you connect it — active calories burned and steps read from Apple Health (iPhone) or Health Connect (Android).</li>
+</ul>
+<p>This data is not sent to us. Deleting the app removes it. You can export it at any time (Profile → Export my data) or delete it (Profile → Delete all data).</p>
+<h2>2. Data sent to process your requests</h2>
+<p>Some features need a server. We use <strong>Supabase</strong> (hosting in the EU, Ireland) and <strong>OpenAI</strong> (AI model provider) as service providers. If OpenAI is unavailable, the same request may be processed by <strong>xAI</strong> (Grok) as a backup AI provider, under the same rules.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>What is sent</th>
+<th>What happens to it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Analyse a meal photo</td>
+<td>A reduced copy of the photo (location/EXIF data removed) and any note you add</td>
+<td>Sent to our server and on to the AI provider to produce an estimate. <strong>Not stored</strong> by us and not used to identify you.</td>
+</tr>
+<tr>
+<td>Estimate from a description</td>
+<td>The meal name and description you typed (plus the meal&#39;s photo, reduced as above, when the meal has one)</td>
+<td>Same as above. Not stored by us.</td>
+</tr>
+<tr>
+<td>Voice input (&quot;Speak&quot;)</td>
+<td>A short audio recording of what you say, made only while you are recording (max. 60 seconds)</td>
+<td>Sent to our server and on to the AI provider to turn it into text, which is returned to the app. The recording is deleted from your phone right after it is sent and <strong>not stored</strong> by us.</td>
+</tr>
+<tr>
+<td>Weekly AI summary / nutrient check</td>
+<td>Aggregated weekly numbers (e.g. average calories, nutrient estimates), your age group, sex, diet and allergies</td>
+<td>No name, birth date, photos or meal list. Not stored by us.</td>
+</tr>
+<tr>
+<td>Monthly AI review (Premium)</td>
+<td>Aggregated numbers for the last 4 weeks (weekly averages, trends, weight change vs plan), the names of your top 5 calorie sources (e.g. &quot;white rice&quot;), your diet and allergies</td>
+<td>No name, birth date, photos or meal list. Not stored by us.</td>
+</tr>
+<tr>
+<td>Daily usage limits</td>
+<td>A random app-install identifier, your IP address and a daily request count</td>
+<td>Kept for up to 14 days to prevent abuse and control costs, then deleted.</td>
+</tr>
+</tbody></table>
+<p>OpenAI (or, as a backup, xAI) processes this data on our behalf to return a result. Under their API terms, API data is not used to train their models. Data may be processed outside the EU (e.g. in the United States) under the European Commission&#39;s Standard Contractual Clauses.</p>
+<p><strong>Legal basis (GDPR):</strong> your explicit consent when you choose to use an AI feature (Art. 6(1)(a) and Art. 9(2)(a) for health-related data), and our legitimate interest in preventing abuse (Art. 6(1)(f)) for usage limits.</p>
+<h2>3. Apple Health and Health Connect (optional)</h2>
+<p>If you choose to connect your watch, Calora asks for permission to <strong>read</strong> two things from Apple Health (iPhone) or Health Connect (Android): <strong>active calories burned</strong> and <strong>steps</strong>. Calora never writes to Apple Health or Health Connect.</p>
+<ul>
+<li>This data is used only to show your calories burned and steps in the app.</li>
+<li>It is stored <strong>only on your phone</strong>. It is never uploaded to our servers, never included in cloud backups, and never sent to the AI service.</li>
+<li>It is never used for advertising or marketing, and never shared with or sold to anyone.</li>
+<li>You can disconnect at any time in the app (Profile → Connected devices), which also deletes what Calora read, and change permissions in the Health app (Sharing → Apps → Calora) or in Health Connect.</li>
+</ul>
+<h2>4. Optional account and cloud backup (when available)</h2>
+<p>If you create an account, we store your <strong>email address</strong> and a <strong>backup of your text data</strong> (profile, goals, meals, weights, settings and weekly reports) in Supabase (EU), so you can restore it on another phone. <strong>Photos are never uploaded.</strong> Each user can access only their own data.</p>
+<p>If you opt in to news emails, we store that consent and when you gave or withdrew it. Your diary and health data are <strong>never</strong> used for marketing. You can withdraw consent at any time in the app.</p>
+<p>You can delete your account and the entire backup at any time (Profile → Account &amp; backup → Delete account).</p>
+<h2>4a. Google Drive backup (optional)</h2>
+<p>If you turn on <strong>Google Drive backup</strong>, you sign in with your Google account and Calora saves, about once a day, a copy of your data (profile, goals, meals with nutrients, weights, settings and reports) and your <strong>meal photos from the last 1 or 3 months</strong> (your choice) to a private <strong>app folder in your own Google Drive</strong>. Calora asks Google only for access to this app folder (the <code>drive.appdata</code> permission): it <strong>cannot see or change any of your other Drive files</strong>, and the folder isn&#39;t visible in your Drive file list.</p>
+<p>The backup is sent directly from your phone to Google; <strong>we don&#39;t receive or keep a copy</strong>. Google&#39;s privacy policy applies to data stored in your Google account. You can turn backup off at any time in the app (Profile → Google Drive backup). To delete the backup itself, open Google Drive on the web → Settings → Manage apps → Calora → Delete hidden app data, or disconnect Calora from your Google account at myaccount.google.com/permissions.</p>
+<p>Calora&#39;s use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+<h2>5. Advertising and purchases</h2>
+<ul>
+<li><strong>Ads:</strong> Calora is free with optional ads. Free users get one AI text estimate a day without an ad; for more, they can <strong>choose</strong> to watch a short rewarded video ad from <strong>Google AdMob</strong> (or go Premium). In the EU and UK, Google&#39;s consent form asks for your choice first. Calora does not ask to track you across other apps (no Apple tracking prompt), so ads are not personalised using the advertising identifier. Google may process device information, coarse location from the IP address, and ad interactions as described in Google&#39;s privacy policy (policies.google.com/privacy). Your diary, photos and health data are <strong>never</strong> shared with advertisers.</li>
+<li><strong>Premium subscription:</strong> €3.99 per month or €17.99 per year, with a free trial when offered by the store. Purchases are handled by Apple (App Store) or Google (Google Play) and <strong>RevenueCat</strong>, which receives a purchase record and an anonymous app user ID. We never receive your payment details. You can cancel in your App Store or Google Play account settings.</li>
+<li><strong>Friends &amp; family codes:</strong> if you redeem a code, the code and your anonymous app user ID are stored to grant Premium.</li>
+</ul>
+<h2>6. What we do not do</h2>
+<ul>
+<li>We do not sell your data.</li>
+<li>We do not use your health or diary data for advertising or marketing.</li>
+<li>We do not use third-party analytics or tracking SDKs to profile you.</li>
+</ul>
+<h2>7. Children</h2>
+<p>Calora is not intended for anyone under 16.</p>
+<h2>8. Your rights</h2>
+<p>Under the GDPR you can access, correct, export or delete your data, withdraw consent, and object to processing. Most of this you can do directly in the app (export, edit, delete). For anything else, contact <a href="mailto:support.calora.ai@gmail.com">support.calora.ai@gmail.com</a>. You also have the right to complain to your local data protection authority.</p>
+<h2>9. Security</h2>
+<p>Data on the server is protected with encryption in transit (HTTPS) and per-user access rules. The AI provider key is held only on our server, never in the app.</p>
+<h2>10. Health disclaimer</h2>
+<p>Calora provides <strong>estimates</strong> for general information. It is not a medical device and does not give medical advice, diagnosis or treatment. Talk to a doctor or registered dietitian about your health, and before taking supplements.</p>
+<h2>11. Changes</h2>
+<p>We will update this page when the app changes, and show the date of the latest version at the top.</p>
+</main></body></html>
